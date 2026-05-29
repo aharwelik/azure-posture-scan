@@ -14,7 +14,7 @@
 
 The **core of a cloud security posture management (CSPM) tool**, open and free. Collect a **read-only** snapshot of an Azure subscription, then score it against a CIS-style benchmark and get a graded, per-domain report card with remediation. No agents, no SaaS, **nothing leaves your tenant.**
 
-🌐 **Landing page:** [`web/index.html`](web/index.html) (ready for GitHub Pages)
+**Landing page:** [`web/index.html`](web/index.html) (ready for GitHub Pages)
 
 ---
 
@@ -63,6 +63,6 @@ bash tests/run-tests.sh    # 8 passed, 0 failed
 ## Author
 
 **Anthony Harwelik** — security & AI engineering
-📧 [aharwelik@gmail.com](mailto:aharwelik@gmail.com) · 🐙 [github.com/aharwelik](https://github.com/aharwelik)
+[aharwelik@gmail.com](mailto:aharwelik@gmail.com) · [github.com/aharwelik](https://github.com/aharwelik)
 
 <sub>© 2026 Anthony Harwelik · MIT License · Posture scoring without the price tag.</sub>
