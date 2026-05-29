@@ -1,0 +1,13 @@
+# snapshots + reports (contain subscription detail)
+azure-snapshot.json
+snap*.json
+report.*
+*.html
+!web/index.html
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

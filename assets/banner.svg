@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="azure-posture-scan">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04152e"/>
+      <stop offset="0.55" stop-color="#072042"/>
+      <stop offset="1" stop-color="#0a2f63"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g stroke="#0e3568" stroke-width="1" opacity="0.5">
+    <path d="M0 80 H1280 M0 160 H1280 M0 240 H1280"/>
+    <path d="M160 0 V320 M320 0 V320 M480 0 V320 M640 0 V320 M800 0 V320 M960 0 V320 M1120 0 V320"/>
+  </g>
+  <!-- gauge -->
+  <g transform="translate(98,108)">
+    <path d="M12 88 A56 56 0 0 1 124 88" fill="none" stroke="#123e74" stroke-width="12" stroke-linecap="round"/>
+    <path d="M12 88 A56 56 0 0 1 96 41" fill="none" stroke="url(#accent)" stroke-width="12" stroke-linecap="round"/>
+    <line x1="68" y1="88" x2="98" y2="52" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="68" cy="88" r="7" fill="url(#accent)"/>
+  </g>
+  <text x="280" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="54" font-weight="700" fill="#e8f1ff">azure-posture-scan</text>
+  <text x="282" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="22" fill="#7dd3fc">read-only Azure CSPM core · CIS benchmark · graded report card</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#a9c7ec">
+    <rect x="282" y="214" width="180" height="30" rx="6" fill="#08203f" stroke="#16467f"/>
+    <text x="298" y="234">Controls-as-data</text>
+    <rect x="476" y="214" width="150" height="30" rx="6" fill="#08203f" stroke="#16467f"/>
+    <text x="492" y="234">No data exfil</text>
+    <rect x="640" y="214" width="120" height="30" rx="6" fill="#08203f" stroke="#16467f"/>
+    <text x="656" y="234">MIT</text>
+  </g>
+  <text x="282" y="286" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        font-size="18" fill="#6f93bf">Anthony Harwelik · github.com/aharwelik · aharwelik@gmail.com</text>
+</svg>
